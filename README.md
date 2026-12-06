@@ -4,12 +4,12 @@
 
 ![Tweed palette](assets/palette.png)
 
-Pop!_OS 24.04 on COSMIC in flint, linen and tan: desktop, terminal,
+Pop!_OS 26.04 on COSMIC in flint, linen and tan: desktop, terminal,
 shell, Firefox, Brave, cursor, wallpapers. Wool, wood and vinyl;
 brick is kept for what is wrong. The dark half of a pair;
 the light half is [cosmic-tweedday-theme](https://github.com/atraxsrc/cosmic-tweedday-theme).
 
-![Pop!_OS](https://img.shields.io/badge/Pop!_OS-24.04_LTS-bda07f?style=for-the-badge&logo=popos&logoColor=white)
+![Pop!_OS](https://img.shields.io/badge/Pop!_OS-26.04_LTS-bda07f?style=for-the-badge&logo=popos&logoColor=white)
 ![COSMIC](https://img.shields.io/badge/COSMIC-1.0.0-919e85?style=for-the-badge)
 ![Tweed](https://img.shields.io/badge/Theme-Tweed-292b31?style=for-the-badge&labelColor=bda07f)
 ![Firefox](https://img.shields.io/badge/Firefox-Tweed-bda07f?style=for-the-badge&logo=firefox-browser&logoColor=white)
@@ -857,7 +857,7 @@ puts the Pop cursor back.
 
 | Tool | What it does |
 |------|-------------|
-| [Pop!_OS 24.04](https://pop.system76.com/) | Base OS by System76 |
+| [Pop!_OS 26.04](https://pop.system76.com/) | Base OS by System76 |
 | [COSMIC DE](https://system76.com/cosmic) | Desktop environment |
 | [oh-my-zsh](https://ohmyz.sh/) | zsh framework + plugins |
 | [lsd](https://github.com/lsd-rs/lsd) | `ls` with icons and colours |
